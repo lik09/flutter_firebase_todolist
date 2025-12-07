@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "11368764508",
+    "project_id": "flutter-firebase-todolis-3f2f6",
+    "storage_bucket": "flutter-firebase-todolis-3f2f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11368764508:android:9c818ca6c7763f47060299",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_todolist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "11368764508-sl87pjb6osdk4bs6tkcem86v23nraesv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_firebase_todolist",
+            "certificate_hash": "9dd677ca3b78570086b258c6d4afcd21690ea892"
+          }
+        },
+        {
+          "client_id": "11368764508-sefi7j5d70scl7a6sp9fajdsckn70vkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxEIzYXZITxKJZ3WRHpyPMA3ZA0nttgQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "11368764508-sefi7j5d70scl7a6sp9fajdsckn70vkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
